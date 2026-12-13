@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment / local config
+.env
+.env.*
+!.env.example
+.vercel/
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and test output
+*.log
+npm-debug.log*
+test-results/
+playwright-report/

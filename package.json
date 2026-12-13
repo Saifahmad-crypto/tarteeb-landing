@@ -1,0 +1,12 @@
+{
+  "name": "tarteeb-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static landing page for Tarteeb-e-Sukoon.",
+  "scripts": {
+    "serve": "python -m http.server 4173",
+    "sync-meta": "node scripts/sync-meta.mjs",
+    "og": "node scripts/generate-og.mjs"
+  }
+}

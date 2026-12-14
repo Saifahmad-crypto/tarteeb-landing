@@ -13,7 +13,7 @@
 export const APP_URL = 'https://thetarteeb.vercel.app'
 
 // Canonical public URL of THIS landing page.
-export const SITE_URL = 'https://tarteeb-landing-saifahmad-crypto.vercel.app'
+export const SITE_URL = 'https://tarteeblanding.vercel.app'
 
 // Owner details.
 export const AUTHOR_NAME = 'Saif Ahmad'

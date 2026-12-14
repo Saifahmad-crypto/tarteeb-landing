@@ -348,6 +348,16 @@ h1 {
   color: var(--muted);
 }
 
+.demo-note {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.install-actions {
+  margin-top: 1.75rem;
+}
+
 .hero-note span {
   padding-inline: 0.2rem;
 }

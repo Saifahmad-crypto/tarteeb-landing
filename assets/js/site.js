@@ -17,6 +17,12 @@ for (const link of document.querySelectorAll('[data-app-link]')) {
   link.href = APP_URL
 }
 
+// Demo entry: the app resolves ?demo=1 at startup and reloads into its own
+// sample database. Same tab, so the demo starts immediately.
+for (const link of document.querySelectorAll('[data-demo-link]')) {
+  link.href = `${APP_URL}/?demo=1`
+}
+
 const authorLink = document.querySelector('[data-author-link]')
 if (authorLink) {
   authorLink.href = AUTHOR_URL

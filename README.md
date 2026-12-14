@@ -40,7 +40,9 @@ All links and owner details live at the top of [`site.config.js`](site.config.js
 | `LAST_UPDATED` / `LAST_UPDATED_ISO` | Footer date | `13 December 2026` |
 | `CLOUDFLARE_ANALYTICS_TOKEN` | Optional cookieless analytics | empty |
 
-JavaScript applies the links at runtime. The static HTML also contains the same
+JavaScript applies the links at runtime. Links marked `data-demo-link` (hero,
+install section and FAQ) are built as `APP_URL + '/?demo=1'`, which opens the
+app's sample-data mode in the same tab. The static HTML also contains the same
 values so links work with JavaScript disabled. When you change a constant, run
 the optional helper to update the `<head>` tags, footer, sitemap and robots file:
 
@@ -165,7 +167,7 @@ The page is designed to stay small:
 - One CSS file, one small ES module, inline SVG icons and no icon font.
 - The desk illustration is inline; screenshots are lazy-loaded with fixed
   dimensions.
-- HTML + CSS + JS + fonts: **96.4 KB raw / 50.5 KB gzip** (screenshots and icons
+- HTML + CSS + JS + fonts: **94.1 KB raw / 48.8 KB gzip** (screenshots and icons
   excluded).
 
 If you add a lot of copy, re-subset the fonts (or accept a larger download).

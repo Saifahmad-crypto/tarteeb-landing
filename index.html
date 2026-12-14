@@ -93,8 +93,10 @@
           <p class="lede">A private planner for students. Plan, focus, track, pray. Works offline. No login.</p>
           <div class="actions">
             <a class="btn" data-app-link href="https://thetarteeb.vercel.app">Open Tarteeb</a>
+            <a class="btn btn-ghost" data-demo-link href="https://thetarteeb.vercel.app/?demo=1">Try the demo</a>
             <a class="btn btn-ghost" href="#install">How to install</a>
           </div>
+          <p class="demo-note">Sample data only. Your own data is never touched.</p>
           <p class="hero-note">Free <span aria-hidden="true">·</span> No account <span aria-hidden="true">·</span> Data stays on your device</p>
         </div>
 
@@ -107,7 +109,7 @@
 .hs:hover .tip,.hs:focus-visible .tip{opacity:1}
 .tip rect{fill:#E5232E}
 .tip text{fill:#fff;font:600 13px 'DM Sans',sans-serif;text-anchor:middle}
-.bulb{animation:tw 3s ease-in-out infinite}
+.bulb{animation:tw 3s ease-in-out infinite;will-change:opacity}
 .bulb:nth-child(2n){animation-delay:1s}.bulb:nth-child(3n){animation-delay:2s}
 @keyframes tw{50%{opacity:.45}}
 .cone{transform-box:fill-box;transform-origin:center}
@@ -398,6 +400,12 @@
             <p class="fine-note">Sharing text or files into Tarteeb from other apps works on Android and desktop.</p>
           </div>
         </div>
+
+        <div class="actions install-actions">
+          <a class="btn" data-app-link href="https://thetarteeb.vercel.app">Open Tarteeb</a>
+          <a class="btn btn-ghost" data-demo-link href="https://thetarteeb.vercel.app/?demo=1">Try the demo</a>
+        </div>
+        <p class="demo-note">Sample data only. Your own data is never touched.</p>
       </div>
     </section>
 
@@ -412,6 +420,10 @@
           <details>
             <summary>Is it free?</summary>
             <p>Yes. Tarteeb is free to use, with no account, no ads and no paid tier for the features shown here.</p>
+          </details>
+          <details>
+            <summary>Can I try it without installing or entering anything?</summary>
+            <p>Yes — open the <a data-demo-link href="https://thetarteeb.vercel.app/?demo=1">sample demo</a> and look around. Sample data only. Your own data is never touched.</p>
           </details>
           <details>
             <summary>Does it work offline?</summary>

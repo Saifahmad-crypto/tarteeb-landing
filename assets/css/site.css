@@ -897,6 +897,10 @@ h2 {
   font-size: 0.9375rem;
 }
 
+.footer-links a[hidden] {
+  display: none;
+}
+
 .footer-meta {
   display: grid;
   gap: 0.65rem;

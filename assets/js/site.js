@@ -2,8 +2,10 @@ import {
   APP_URL,
   AUTHOR_NAME,
   AUTHOR_URL,
-  CONTACT_URL,
+  CONTACT_EMAIL_PARTS,
   GITHUB_URL,
+  LINKEDIN_URL,
+  INSTAGRAM_URL,
   LAST_UPDATED,
   LAST_UPDATED_ISO,
   CLOUDFLARE_ANALYTICS_TOKEN
@@ -29,16 +31,39 @@ if (authorLink) {
   authorLink.textContent = AUTHOR_NAME
 }
 
+// Contact email is stored split in site.config.js and joined here, so the
+// full address never appears in the HTML source. Without JavaScript the
+// "Contact on GitHub" link (visible by default) is the fallback; with an
+// email set it is replaced by the mailto link.
 const contactLink = document.querySelector('[data-contact-link]')
-if (contactLink) contactLink.href = CONTACT_URL
-
-const githubLink = document.querySelector('[data-github-link]')
-if (githubLink) {
-  if (GITHUB_URL) {
-    githubLink.href = GITHUB_URL
-    githubLink.hidden = false
+const contactGithubLink = document.querySelector('[data-contact-github]')
+const email =
+  Array.isArray(CONTACT_EMAIL_PARTS) && CONTACT_EMAIL_PARTS.length === 2
+    ? `${CONTACT_EMAIL_PARTS[0]}@${CONTACT_EMAIL_PARTS[1]}`
+    : ''
+if (contactLink) {
+  if (email) {
+    contactLink.href = `mailto:${email}`
+    contactLink.hidden = false
+    if (contactGithubLink) contactGithubLink.hidden = true
   } else {
-    githubLink.remove()
+    contactLink.remove()
+  }
+}
+if (contactGithubLink && !GITHUB_URL) contactGithubLink.remove()
+
+for (const [selector, url] of [
+  ['[data-github-link]', GITHUB_URL],
+  ['[data-linkedin-link]', LINKEDIN_URL],
+  ['[data-instagram-link]', INSTAGRAM_URL]
+]) {
+  const link = document.querySelector(selector)
+  if (!link) continue
+  if (url) {
+    link.href = url
+    link.hidden = false
+  } else {
+    link.remove()
   }
 }
 

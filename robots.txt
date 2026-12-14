@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tarteeb.example.com/sitemap.xml
+Sitemap: https://tarteeb-landing-saifahmad-crypto.vercel.app/sitemap.xml

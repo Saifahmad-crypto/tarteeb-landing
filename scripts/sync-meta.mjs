@@ -12,7 +12,9 @@ import {
   SITE_URL,
   AUTHOR_NAME,
   AUTHOR_URL,
-  CONTACT_URL,
+  GITHUB_URL,
+  LINKEDIN_URL,
+  INSTAGRAM_URL,
   LAST_UPDATED,
   LAST_UPDATED_ISO
 } from '../site.config.js'
@@ -52,9 +54,23 @@ html = html.replace(
   /(<a data-author-link href=")[^"]*(">)[^<]*(<\/a>)/,
   `$1${AUTHOR_URL}$2${AUTHOR_NAME}$3`
 )
+// The contact email is built by assets/js/site.js from split config parts;
+// the static href stays "#" so the full address never enters the HTML.
 html = html.replace(
-  /(<a data-contact-link href=")[^"]*(")/,
-  `$1${CONTACT_URL}$2`
+  /(<a data-github-link href=")[^"]*(")/,
+  `$1${GITHUB_URL}$2`
+)
+html = html.replace(
+  /(<a data-linkedin-link href=")[^"]*(")/,
+  `$1${LINKEDIN_URL}$2`
+)
+html = html.replace(
+  /(<a data-instagram-link href=")[^"]*(")/,
+  `$1${INSTAGRAM_URL}$2`
+)
+html = html.replace(
+  /(<a data-contact-github href=")[^"]*(")/,
+  `$1${GITHUB_URL}$2`
 )
 html = html.replace(
   /(<time datetime=")[^"]*(" data-last-updated>)[^<]*(<\/time>)/,

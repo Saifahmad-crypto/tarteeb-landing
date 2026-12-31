@@ -28,8 +28,8 @@ export const INSTAGRAM_URL = 'https://www.instagram.com/saif_4hmad'
 export const CONTACT_EMAIL_PARTS = ['saif4ahmad30', 'gmail.com']
 
 // Shown in the footer as "Last updated".
-export const LAST_UPDATED = '14 December 2026'
-export const LAST_UPDATED_ISO = '2026-12-14'
+export const LAST_UPDATED = '1 January 2027'
+export const LAST_UPDATED_ISO = '2027-01-01'
 
 // Optional. Paste a Cloudflare Web Analytics token to enable the cookieless
 // beacon. Empty string = no analytics and no third-party requests at all.

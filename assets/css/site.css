@@ -963,3 +963,36 @@ h2 {
     padding-block: 1.5rem;
   }
 }
+
+/* Mobile sticky CTA */
+.mobile-cta {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .mobile-cta {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(250, 249, 247, 0.92);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(17, 17, 17, 0.08);
+    justify-content: center;
+  }
+
+  .mobile-cta .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .mobile-cta {
+      background: rgba(17, 17, 17, 0.92);
+      border-top-color: rgba(255, 255, 255, 0.1);
+    }
+  }
+}
